@@ -1,0 +1,32 @@
+a= float(input("enter the height (in cm) = "))
+x=a/100
+y= float(input("enter the weight (in kg) = "))
+bmi= y/x**2
+print("your bmi is ",bmi) 
+if bmi<16.0:
+    print("you are underweight (severe thinness)")
+elif bmi>16.0 and bmi<16.9:
+    print("you are underweight (modrate thinness)")
+elif bmi>17.0 and bmi<18.4:
+    print("you are underweight (mild thinness)")
+elif bmi>18.5 and bmi<24.9:
+    print("you are normal ")
+elif bmi>25.0 and bmi<29.9:
+    print("you are overweight (pre-obuse)")
+elif bmi>30.0 and bmi<34.9:
+    print("you are obused (class I)")
+elif bmi>35.0 and bmi<39.9:
+    print("you are obused (class II)")
+else: 
+    print("you are obused (class III)")
+if  bmi<18.4:
+    a = 18.6*x**2
+    b=a-y
+    print("you want to increase",b,"Kg")
+elif bmi>25.0 and  bmi<39.9:
+    a = 30.1*x**2
+    b=y-a
+    print("you want to decrease",b,"Kg")
+else:
+    print("you have perfect weight ")
+print("thank you")    
