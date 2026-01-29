@@ -1,6 +1,38 @@
-a= float(input("enter the height (in cm) = "))
-x=a/100
-y= float(input("enter the weight (in kg) = "))
+c=input('''In which unit do you want to enter the height :
+1. centimeter
+2. metre
+3. inch
+4. feet
+Enter the dight of the following = ''')
+if c==1:
+    a= float(input("enter the height (in centimeters) = "))
+    x=a/100
+elif c==2:
+    x= float(input("enter the height (in metres) = "))
+elif c==3:
+    a= float(input("enter the height (in inch) = "))
+    x=a*0.0254
+elif c==4:
+    a= float(input("enter the height (in feet) = "))
+    x=a*0.3048
+
+d=input('''In which unit do you want to enter the weight :
+1. miligram
+2. gram
+3. decagram
+4. kilogram
+Enter the dight of the following = ''')
+if d==1:
+    e= float(input("enter the weight (in miligram) = "))
+    y=e/1000000
+elif d==2:
+    e= float(input("enter the weight (in gram) = "))
+    y=e/1000
+elif d==3:
+    e= float(input("enter the weight (in decagram) = "))
+    y=e/100
+elif d==4:
+    y= float(input("enter the weight (in kilogram) = "))
 bmi= y/x**2
 print("your bmi is ",bmi) 
 if bmi<16.0:
@@ -29,4 +61,4 @@ elif bmi>25.0 and  bmi<39.9:
     print("you want to decrease",b,"Kg")
 else:
     print("you have perfect weight ")
-print("thank you")    
+print("thank you") 
